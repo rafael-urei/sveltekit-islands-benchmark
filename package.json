@@ -54,6 +54,7 @@
 	},
 	"dependencies": {
 		"@tailwindcss/vite": "^4.3.5",
+		"ogygia": "^0.19.4",
 		"tailwindcss": "^4.3.5"
 	}
 }

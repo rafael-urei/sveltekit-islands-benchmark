@@ -1,5 +1,6 @@
 <script lang="ts">
-	import MobileMenu from '#lib/MobileMenu.svelte';
+	// Island: no JS until the first tap/hover/focus on the menu button.
+	import MobileMenu from '#lib/MobileMenu.svelte' with { wake: 'interaction' };
 	import { Button } from '#lib/components/ui/button/index.js';
 	import WavesIcon from 'phosphor-svelte/lib/Waves';
 

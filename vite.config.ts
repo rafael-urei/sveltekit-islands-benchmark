@@ -3,9 +3,12 @@ import { playwright } from '@vitest/browser-playwright';
 import adapter from '@sveltejs/adapter-auto';
 import { sveltekit } from '@sveltejs/kit/vite';
 import tailwindcss from '@tailwindcss/vite';
+import { ogygia } from 'ogygia/vite';
 
 export default defineConfig({
 	plugins: [
+		// ogygia must come before sveltekit().
+		ogygia(),
 		sveltekit({
 			compilerOptions: {
 				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.

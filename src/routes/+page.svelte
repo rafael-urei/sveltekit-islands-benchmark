@@ -1,8 +1,9 @@
 <script lang="ts">
 	import SiteHeader from '#lib/SiteHeader.svelte';
 	import SiteFooter from '#lib/SiteFooter.svelte';
-	import PricingToggle from '#lib/PricingToggle.svelte';
-	import SignupForm from '#lib/SignupForm.svelte';
+	// Islands: the only components that ship JS on this page.
+	import PricingToggle from '#lib/PricingToggle.svelte' with { wake: 'visible' };
+	import SignupForm from '#lib/SignupForm.svelte' with { wake: 'interaction' };
 	import * as Card from '#lib/components/ui/card/index.js';
 	import { Badge } from '#lib/components/ui/badge/index.js';
 	import { Button } from '#lib/components/ui/button/index.js';

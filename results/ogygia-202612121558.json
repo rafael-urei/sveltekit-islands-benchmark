@@ -1,0 +1,173 @@
+{
+  "label": "ogygia",
+  "date": "2026-12-12T15:58:55.861Z",
+  "runs": 5,
+  "pages": {
+    "/": {
+      "lighthouseRuns": [
+        {
+          "score": 99,
+          "fcp": 1669.195,
+          "lcp": 1669.195,
+          "tbt": 0,
+          "cls": 0.02993232111162167,
+          "scripting": 54.093,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1633.526,
+          "lcp": 1633.526,
+          "tbt": 0,
+          "cls": 0.02993232111162167,
+          "scripting": 50.78299999999999,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1637.029,
+          "lcp": 1637.029,
+          "tbt": 0,
+          "cls": 0.02993232111162167,
+          "scripting": 50.68700000000001,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1655.986,
+          "lcp": 1655.986,
+          "tbt": 0,
+          "cls": 0.02993232111162167,
+          "scripting": 50.423000000000016,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1652.332,
+          "lcp": 1652.332,
+          "tbt": 0,
+          "cls": 0.02993232111162167,
+          "scripting": 50.14800000000001,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        }
+      ],
+      "median": {
+        "score": 99,
+        "fcp": 1652.332,
+        "lcp": 1652.332,
+        "tbt": 0,
+        "cls": 0.02993232111162167,
+        "scripting": 50.68700000000001
+      },
+      "tbtRange": [
+        0,
+        0
+      ],
+      "js": {
+        "onLoad": {
+          "files": 7,
+          "transfer": 37590,
+          "resource": 102049
+        },
+        "afterScroll": {
+          "files": 33,
+          "transfer": 138881,
+          "resource": 376570
+        }
+      }
+    },
+    "/big": {
+      "lighthouseRuns": [
+        {
+          "score": 99,
+          "fcp": 1748.792,
+          "lcp": 1748.792,
+          "tbt": 21.14800000000014,
+          "cls": 0.03416932001910933,
+          "scripting": 51.879000000000005,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1759.383,
+          "lcp": 1759.383,
+          "tbt": 24.422000000000025,
+          "cls": 0.03416932001910933,
+          "scripting": 51.52600000000002,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1759.976,
+          "lcp": 1759.976,
+          "tbt": 16.690000000000055,
+          "cls": 0.03416932001910933,
+          "scripting": 51.83599999999999,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1697.348,
+          "lcp": 1697.348,
+          "tbt": 22.355000000000018,
+          "cls": 0.03416932001910933,
+          "scripting": 49.732000000000006,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        },
+        {
+          "score": 99,
+          "fcp": 1788.983,
+          "lcp": 1788.983,
+          "tbt": 39.79899999999998,
+          "cls": 0.03416932001910933,
+          "scripting": 52.486000000000026,
+          "jsFiles": 7,
+          "jsTransfer": 39970,
+          "jsResource": 102049
+        }
+      ],
+      "median": {
+        "score": 99,
+        "fcp": 1759.383,
+        "lcp": 1759.383,
+        "tbt": 22.355000000000018,
+        "cls": 0.03416932001910933,
+        "scripting": 51.83599999999999
+      },
+      "tbtRange": [
+        16.690000000000055,
+        39.79899999999998
+      ],
+      "js": {
+        "onLoad": {
+          "files": 7,
+          "transfer": 37590,
+          "resource": 102049
+        },
+        "afterScroll": {
+          "files": 35,
+          "transfer": 145238,
+          "resource": 391159
+        }
+      }
+    }
+  }
+}

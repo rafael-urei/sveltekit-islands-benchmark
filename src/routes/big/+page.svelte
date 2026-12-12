@@ -4,9 +4,10 @@
 	// the mobile menu, the pricing toggle, the search demo and the signup form.
 	import SiteHeader from '#lib/SiteHeader.svelte';
 	import SiteFooter from '#lib/SiteFooter.svelte';
-	import PricingToggle from '#lib/PricingToggle.svelte';
-	import SignupForm from '#lib/SignupForm.svelte';
-	import NoteSearchDemo from '#lib/NoteSearchDemo.svelte';
+	// Islands: the only components that ship JS on this page.
+	import PricingToggle from '#lib/PricingToggle.svelte' with { wake: 'visible' };
+	import SignupForm from '#lib/SignupForm.svelte' with { wake: 'interaction' };
+	import NoteSearchDemo from '#lib/NoteSearchDemo.svelte' with { wake: 'visible' };
 	import * as Card from '#lib/components/ui/card/index.js';
 	import * as Avatar from '#lib/components/ui/avatar/index.js';
 	import * as Table from '#lib/components/ui/table/index.js';
